@@ -19,7 +19,3 @@ def add_route(a: int, b: int):
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
-
-
-def add(a: int, b: int) -> int:
-    return a + b
